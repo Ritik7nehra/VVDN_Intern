@@ -1,0 +1,14 @@
+[
+  {"q": "Which model is the champion and how was it chosen?", "gold": "model-card.md::Model details"},
+  {"q": "What should the model not be used for?", "gold": "model-card.md::Out-of-scope use"},
+  {"q": "How many duplicate rows were found in the data?", "gold": "model-card.md::Data"},
+  {"q": "What is the MAE of the champion on the test set?", "gold": "model-card.md::Performance (held-out test set, 1,914 rows)"},
+  {"q": "Which feature matters most for the predictions?", "gold": "model-card.md::Drivers"},
+  {"q": "At what PSI value should a retrain review be triggered?", "gold": "model-card.md::Monitoring plan"},
+  {"q": "Why can't we run a classic A/B test with randomised users in a power plant?", "gold": "experiment-design-and-ab-testing.md::Proposed online evaluation"},
+  {"q": "How many readings are needed to detect a 0.2 MW improvement?", "gold": "experiment-design-and-ab-testing.md::Sample size"},
+  {"q": "How do we know the tuned model is better than the internship model?", "gold": "experiment-design-and-ab-testing.md::Offline evidence (done)"},
+  {"q": "What could threaten the validity of an online test?", "gold": "experiment-design-and-ab-testing.md::Threats to validity"},
+  {"q": "Where does the model perform worse and what might cause large errors?", "gold": "model-card.md::Where the model is weaker"},
+  {"q": "Why is offline R2 not the same as the business outcome?", "gold": "experiment-design-and-ab-testing.md::Why offline R² is not the business outcome"}
+]

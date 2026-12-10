@@ -1,0 +1,19 @@
+{
+  "Random Forest": {
+    "m__max_depth": null,
+    "m__max_features": 0.5,
+    "m__min_samples_leaf": 1,
+    "m__n_estimators": 293
+  },
+  "Gradient Boosting": {
+    "m__l2_regularization": 0.017538232373118037,
+    "m__learning_rate": 0.055166682345762455,
+    "m__max_iter": 520,
+    "m__max_leaf_nodes": 43
+  },
+  "SVR (RBF)": {
+    "m__C": 84.64252827630285,
+    "m__epsilon": 0.30069384832521057,
+    "m__gamma": 0.9062263471261948
+  }
+}

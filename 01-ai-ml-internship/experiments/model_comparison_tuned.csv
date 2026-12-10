@@ -1,0 +1,11 @@
+model,stage,r2,mae,rmse,cv_r2_mean,cv_r2_std,fit_seconds
+Gradient Boosting (tuned),tuned,0.9697,2.1917,2.9756,0.9643,0.0024,23.1202
+Random Forest (tuned),tuned,0.9674,2.2663,3.0889,0.9615,0.0025,136.3969
+Gradient Boosting,baseline,0.9651,2.4096,3.195,0.9589,0.0024,0.6134
+Random Forest,baseline,0.965,2.3472,3.1977,0.9584,0.0025,4.6106
+SVR (RBF) (tuned),tuned,0.9517,2.7337,3.7605,0.9473,0.0038,78.3723
+Polynomial (deg 4),baseline,0.9456,3.1432,3.9901,0.9406,0.0032,0.1489
+MLP (sklearn),baseline,0.9442,3.1592,4.0393,0.9368,0.0028,11.2153
+SVR (RBF),baseline,0.943,3.1433,4.0824,0.9383,0.0027,5.2795
+Multiple Linear,baseline,0.9325,3.5666,4.4423,0.9275,0.0031,1.1176
+Decision Tree,baseline,0.921,3.1633,4.8074,0.9246,0.0065,0.1497
