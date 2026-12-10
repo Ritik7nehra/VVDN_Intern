@@ -1,17 +1,25 @@
-<p align="center"><img src="assets/banner.svg" alt="Ritik: Business Analysis, Low-Code, Power BI, Automation" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Ritik: ML Engineering, Business Analysis, Power BI, Automation" width="100%"></p>
 
-# Internship Portfolio · Business Analysis, Low-Code, Power BI & Automation
+# Internship Portfolio · Machine Learning Engineering, Business Analysis & Automation
 
-This repository documents my internship work and shows **how I work**: from eliciting requirements and modelling processes, to building dashboards and automation, to testing and training users. It has two parts.
+This repository documents my internship work and shows **how I work**: from gathering requirements and preparing ground-truth data, to building, testing and serving machine-learning models, to modelling processes, building dashboards and training users. It has two parts.
 
 | Part | What it is | Start here |
 |---|---|---|
-| **[01 · AI/ML internship, VVDN Technologies](01-ai-ml-internship/README.md)** | Real project and documents: regression models on a combined cycle power plant dataset, with the internship letter and report | [Results: 96.14% R²](01-ai-ml-internship/README.md#results-re-run-and-verified) |
+| **[01 · AI/ML internship, VVDN Technologies](01-ai-ml-internship/README.md)** | Real project and documents: five tuned regression models on a combined cycle power plant dataset (random forest 96.16% R²), with the internship letter and report. Extended with a data-quality gate, leakage-safe tuning (96.97% R²), tests, an API, SQL, labelling QA and LLM-evaluation work | [ML role skills map](01-ai-ml-internship/README.md#beyond-the-internship-ml-engineering-extensions) |
 | **[02–07 · Business-analysis portfolio](02-business-analysis/README.md)** | An end-to-end **sample case study** (*Project Meridian*, an HR hiring and document-processing modernisation) that demonstrates each area of my business-analyst internship | [Case study overview](02-business-analysis/README.md) |
 
-> **A note on authenticity.** The documents in `01-ai-ml-internship/certificates` and `reports` are my real internship records. Everything in folders 02–07 is a **sanitised, illustrative sample**: a fictional organisation, synthetic data, and templates built to show the method and quality of my work. It contains no employer-confidential material, and its numbers are sample values, not results I am claiming.
+> **A note on authenticity.** The internship documents in `01-ai-ml-internship/certificates` and `reports` and the original modelling work are real. The ML-engineering extensions in the same folder were built after the internship, with agentic coding tools, and are labelled as portfolio work with their status (run, tested or not run) stated. The documents are my real internship records. Everything in folders 02–07 is a **sanitised, illustrative sample**: a fictional organisation, synthetic data, and templates built to show the method and quality of my work. It contains no employer-confidential material, and its numbers are sample values, not results I am claiming.
 
 ---
+
+## ML internship summary
+**Role:** AI/ML Intern · **Organisation:** VVDN Technologies · **Period:** 01 Nov 2023 – 31 Dec 2023
+
+- **Gathered requirements from stakeholders**, worked with global teams, and **labelled data to create ground-truth datasets** for energy projects.
+- **Tuned five regression models** to predict power plant output from temperature, pressure, humidity and exhaust vacuum; the **random forest scored R² 96.16%**.
+
+Portfolio extensions on the same project (not internship deliverables): data-quality checks, leakage-safe tuning with a tracked experiment log (tuned gradient boosting, 96.97% R²), 16 automated tests, a FastAPI service with a Dockerfile, SQL analysis, labelling QA, an LLM/RAG evaluation harness and an A/B-testing design. Not covered: recommenders, NLP models or sequential data, and PyTorch/TensorFlow runs. Details and limits are in the [folder README](01-ai-ml-internship/README.md).
 
 ## Business Analyst internship
 **Role:** Business Analyst Intern · **Organisation:** [Organisation] · **Period:** [Month YYYY – Month YYYY]
@@ -45,7 +53,10 @@ Working with the Project Manager, Portfolio Manager and business stakeholders on
 | **Low-code configuration and administration** | [Workflow specs](03-low-code-platform/workflow-design-specs.md) · [Roles and permissions](03-low-code-platform/roles-and-permissions-matrix.md) · [Admin runbook](03-low-code-platform/admin-runbook.md) |
 | **PowerShell automation and technical analysis** | [Document-processing module](05-document-processing/README.md) · [4 PowerShell scripts](05-document-processing/powershell) · [Scan quality standards](05-document-processing/standards/scan-quality-criteria.md) |
 | **Training and change enablement** | [Training plan](07-training-and-change/training-plan.md) · [HR staff guide](07-training-and-change/hr-staff-guide.md) · [Hiring manager guide](07-training-and-change/hiring-manager-quick-reference.md) · [Employee FAQ](07-training-and-change/employee-faq.md) |
-| **Data analysis / machine learning** | [AI/ML internship](01-ai-ml-internship/README.md) · [`run_models.py`](01-ai-ml-internship/src/run_models.py) |
+| **Machine learning and model tuning** | [AI/ML internship](01-ai-ml-internship/README.md) · [`run_models.py`](01-ai-ml-internship/src/run_models.py) · [`train.py`](01-ai-ml-internship/src/ccpp_ml/train.py) · [Model card](01-ai-ml-internship/docs/model-card.md) |
+| **Data quality, SQL and experiments** | [Quality gate](01-ai-ml-internship/src/ccpp_ml/data_quality.py) · [SQL queries](01-ai-ml-internship/sql/queries.sql) · [A/B design](01-ai-ml-internship/docs/experiment-design-and-ab-testing.md) · [Significance and power](01-ai-ml-internship/experiments/significance_and_power.py) |
+| **Model serving and testing** | [FastAPI service](01-ai-ml-internship/serving/app.py) · [Dockerfile](01-ai-ml-internship/serving/Dockerfile) · [Tests](01-ai-ml-internship/tests) |
+| **Data labelling and LLM evaluation** | [Labelling guidelines and QA](01-ai-ml-internship/data-labeling/guidelines.md) · [RAG evaluation harness](01-ai-ml-internship/llm-eval/README.md) |
 
 ## The case study at a glance
 
@@ -71,7 +82,7 @@ Gap → Business requirement → Functional requirement → User story + accepta
 
 ## Repository map
 ```
-├── 01-ai-ml-internship/        VVDN AI/ML internship: code, data, results, report, letter
+├── 01-ai-ml-internship/        VVDN AI/ML internship: code, tests, API, SQL, docs, results, report, letter
 ├── 02-business-analysis/       Requirements · process models · gap analysis · procurement · stakeholders
 ├── 03-low-code-platform/       Workflow specs · roles & permissions · admin runbook · automation backlog
 ├── 04-power-bi/                Data model · DAX · Power Query · dashboard design · synthetic data
@@ -79,6 +90,7 @@ Gap → Business requirement → Functional requirement → User story + accepta
 ├── 06-uat-testing/             UAT plan · 41 test cases · defect log · sign-off · regression checklist
 ├── 07-training-and-change/     Training plan · guides · FAQ · communication templates
 ├── tools/                      Generators and checkers (Python)
+├── .github/workflows/          CI: ML tests, traceability check, link check
 ├── docs/                       Optional GitHub Pages landing page
 └── assets/                     Banner
 ```
@@ -92,10 +104,11 @@ python tools/build_dashboard_preview.py    # KPI values + dashboard images
 python tools/check_sample_batch.py         # expected results for the PowerShell batch check
 python tools/check_repo.py                 # verifies every relative link in the Markdown files
 python 01-ai-ml-internship/src/run_models.py
+python -m pytest 01-ai-ml-internship/tests -q   # needs 01-ai-ml-internship/requirements.txt
 ```
 
 ## Tools and methods
-Requirements & modelling: BABOK-style elicitation, user stories, Gherkin, MoSCoW, SIPOC, swimlanes, RACI · Low-code workflow and security design · Power BI (DAX, Power Query, star schema) · PowerShell · Python (pandas, scikit-learn, matplotlib) · Mermaid & Graphviz · Excel (formula-driven scoring).
+Requirements & modelling: BABOK-style elicitation, user stories, Gherkin, MoSCoW, SIPOC, swimlanes, RACI · Low-code workflow and security design · Power BI (DAX, Power Query, star schema) · PowerShell · Python (pandas, scikit-learn, FastAPI, pytest, matplotlib) · SQL · Docker · Mermaid & Graphviz · Excel (formula-driven scoring).
 
 ## Contact
 GitHub: [@Ritik7nehra](https://github.com/Ritik7nehra) · LinkedIn: [add link] · Email: [add address]

@@ -1,0 +1,24 @@
+{
+  "n_test_rows": 1914,
+  "mae_internship_rf10": 2.4547,
+  "mae_champion": 2.1917,
+  "mean_paired_mae_improvement_mw": 0.263,
+  "bootstrap_95ci_mw": [
+    0.1919,
+    0.3339
+  ],
+  "wilcoxon_p_value": 3.1888027796416843e-09,
+  "sd_of_paired_differences_mw": 1.5888,
+  "planning": {
+    "alpha": 0.05,
+    "power": 0.8,
+    "rows_needed_to_detect_improvement_mw": {
+      "0.05": 7925,
+      "0.1": 1982,
+      "0.2": 496,
+      "0.5": 80
+    },
+    "minimum_detectable_improvement_with_1000_rows_mw": 0.1408,
+    "minimum_detectable_improvement_with_n_test_rows_mw": 0.1017
+  }
+}

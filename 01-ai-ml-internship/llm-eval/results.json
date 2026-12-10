@@ -1,0 +1,157 @@
+{
+  "summary": {
+    "n_questions": 12,
+    "n_chunks": 16,
+    "recall@1": 0.667,
+    "recall@3": 0.833,
+    "MRR": 0.722,
+    "mean_groundedness": 1.0,
+    "generator": "ExtractiveGenerator"
+  },
+  "rows": [
+    {
+      "question": "Which model is the champion and how was it chosen?",
+      "gold": "model-card.md::Model details",
+      "retrieved": [
+        "experiment-design-and-ab-testing.md::Offline evidence (done)",
+        "model-card.md::Performance (held-out test set, 1,914 rows)",
+        "model-card.md::Model details"
+      ],
+      "rank": 3,
+      "groundedness": 1.0,
+      "answer": "| Does tuning beat the internship model? [1] | Is the ranking stable? [1]"
+    },
+    {
+      "question": "What should the model not be used for?",
+      "gold": "model-card.md::Out-of-scope use",
+      "retrieved": [
+        "model-card.md::Intended use",
+        "experiment-design-and-ab-testing.md::Offline evidence (done)",
+        "model-card.md::Where the model is weaker"
+      ],
+      "rank": null,
+      "groundedness": 1.0,
+      "answer": "It is a decision aid, not a control system, and it should not be used for safety-critical actions. [1] Planning support for operators: estimate expected output under forecast ambient conditions and flag readings that deviate strongly from expectation. [1]"
+    },
+    {
+      "question": "How many duplicate rows were found in the data?",
+      "gold": "model-card.md::Data",
+      "retrieved": [
+        "model-card.md::Data",
+        "model-card.md::Performance (held-out test set, 1,914 rows)",
+        "experiment-design-and-ab-testing.md::Offline evidence (done)"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "Data quality gate passes; two documented findings: 41 exactly duplicated rows and 55 humidity readings slightly above 100% (hygrometer tolerance), kept and flagged. [1] 9,568 hourly full-load records (AT, V, AP, RH, PE). [1]"
+    },
+    {
+      "question": "What is the MAE of the champion on the test set?",
+      "gold": "model-card.md::Performance (held-out test set, 1,914 rows)",
+      "retrieved": [
+        "model-card.md::Performance (held-out test set, 1,914 rows)",
+        "experiment-design-and-ab-testing.md::Offline evidence (done)",
+        "experiment-design-and-ab-testing.md::Proposed online evaluation"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "The champion improves MAE over the internship model by 0.26 MW (95% bootstrap CI 0.19 to 0.33 MW, Wilcoxon p < 1e-8 on paired errors). [1] | Model | R\u00b2 | MAE (MW) | RMSE (MW) | 5-fold CV R\u00b2 | [1]"
+    },
+    {
+      "question": "Which feature matters most for the predictions?",
+      "gold": "model-card.md::Drivers",
+      "retrieved": [
+        "experiment-design-and-ab-testing.md::Why offline R\u00b2 is not the business outcome",
+        "model-card.md::Ethical and operational notes",
+        "experiment-design-and-ab-testing.md::Proposed online evaluation"
+      ],
+      "rank": null,
+      "groundedness": 1.0,
+      "answer": "A model with a lower MAE helps only if (a) the error reduction matters at the decisions' tolerance, and (b) live data resembles the training data. [1] R\u00b2 and MAE say how close predictions are to history. [1]"
+    },
+    {
+      "question": "At what PSI value should a retrain review be triggered?",
+      "gold": "model-card.md::Monitoring plan",
+      "retrieved": [
+        "model-card.md::Monitoring plan",
+        "experiment-design-and-ab-testing.md::Threats to validity",
+        "model-card.md::Model details"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "Track population stability (PSI) and KS statistics on the four inputs against the training data (`ccpp_ml.data_quality.drift_report`); alert at PSI above 0.1 and retrain review above 0.25. [1] Track rolling MAE once actual output is observed. [1]"
+    },
+    {
+      "question": "Why can't we run a classic A/B test with randomised users in a power plant?",
+      "gold": "experiment-design-and-ab-testing.md::Proposed online evaluation",
+      "retrieved": [
+        "experiment-design-and-ab-testing.md::Proposed online evaluation",
+        "model-card.md::Model details",
+        "experiment-design-and-ab-testing.md::Sample size"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "A power plant has one unit, so classic user-level A/B randomisation does not apply. [1] **A/A check first:** run the same model in both arms to measure noise and confirm the logging and assignment work. [1]"
+    },
+    {
+      "question": "How many readings are needed to detect a 0.2 MW improvement?",
+      "gold": "experiment-design-and-ab-testing.md::Sample size",
+      "retrieved": [
+        "experiment-design-and-ab-testing.md::Sample size",
+        "model-card.md::Where the model is weaker",
+        "experiment-design-and-ab-testing.md::Proposed online evaluation"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "| Improvement to detect | Paired readings needed | [1] With hourly data, 1,000 readings is roughly six weeks, so a shadow test of about two months can confirm an improvement of 0.1 MW. [1]"
+    },
+    {
+      "question": "How do we know the tuned model is better than the internship model?",
+      "gold": "experiment-design-and-ab-testing.md::Offline evidence (done)",
+      "retrieved": [
+        "model-card.md::Performance (held-out test set, 1,914 rows)",
+        "model-card.md::Model details",
+        "experiment-design-and-ab-testing.md::Offline evidence (done)"
+      ],
+      "rank": 3,
+      "groundedness": 1.0,
+      "answer": "The champion improves MAE over the internship model by 0.26 MW (95% bootstrap CI 0.19 to 0.33 MW, Wilcoxon p < 1e-8 on paired errors). [1] | Model | R\u00b2 | MAE (MW) | RMSE (MW) | 5-fold CV R\u00b2 | [1]"
+    },
+    {
+      "question": "What could threaten the validity of an online test?",
+      "gold": "experiment-design-and-ab-testing.md::Threats to validity",
+      "retrieved": [
+        "experiment-design-and-ab-testing.md::Threats to validity",
+        "experiment-design-and-ab-testing.md::Proposed online evaluation",
+        "experiment-design-and-ab-testing.md::Why offline R\u00b2 is not the business outcome"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "Seasonality (run across seasons or block by week), novelty effects, operators acting on the forecast and changing the outcome (use shadow mode first), and data drift (monitored by PSI). [1]"
+    },
+    {
+      "question": "Where does the model perform worse and what might cause large errors?",
+      "gold": "model-card.md::Where the model is weaker",
+      "retrieved": [
+        "model-card.md::Where the model is weaker",
+        "experiment-design-and-ab-testing.md::Proposed online evaluation",
+        "experiment-design-and-ab-testing.md::Offline evidence (done)"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "The largest individual errors (up to about 27 MW) occur on isolated readings that look normal on all four inputs, suggesting unobserved factors such as unit maintenance or sensor error. [1] Mean absolute error is similar across temperature bands (2.0 to 2.4 MW) and bias is near zero. [1]"
+    },
+    {
+      "question": "Why is offline R2 not the same as the business outcome?",
+      "gold": "experiment-design-and-ab-testing.md::Why offline R\u00b2 is not the business outcome",
+      "retrieved": [
+        "experiment-design-and-ab-testing.md::Why offline R\u00b2 is not the business outcome",
+        "experiment-design-and-ab-testing.md::How this maps to product experimentation",
+        "experiment-design-and-ab-testing.md::Threats to validity"
+      ],
+      "rank": 1,
+      "groundedness": 1.0,
+      "answer": "The business outcome is what operators *do* with them: scheduling load, planning maintenance, or flagging under-performance. [1] A model with a lower MAE helps only if (a) the error reduction matters at the decisions' tolerance, and (b) live data resembles the training data. [1]"
+    }
+  ]
+}

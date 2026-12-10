@@ -1,0 +1,8 @@
+{
+  "name": "Gradient Boosting (tuned)",
+  "metrics": {
+    "r2": 0.9697,
+    "mae": 2.1917,
+    "rmse": 2.9756
+  }
+}
