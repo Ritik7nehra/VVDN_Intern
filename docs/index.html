@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ritik · ML Engineering and Business Analysis Portfolio</title>
+<title>Ritik · Machine Learning and Deep Learning Intern, VVDN Technologies</title>
 <meta name="description" content="Machine learning engineering (scikit-learn, testing, serving, SQL, evaluation) and business analysis portfolio.">
 <style>
   :root{--ink:#0B2545;--navy:#134074;--teal:#13A89E;--mint:#E6F6F4;--amber:#F2A541;--grey:#5b6b82;--line:#dde3ec;--bg:#F6F8FB}
@@ -42,10 +42,10 @@
 <body>
 <header class="hero"><div class="wrap">
   <h1>Ritik</h1>
-  <p class="lead">Machine Learning · Data Quality · Model Serving · Business Analysis</p>
-  <p>An AI/ML internship at VVDN Technologies (requirements, ground-truth labelling, five tuned regression models), extended with the engineering around a model: quality checks, tracked experiments, tests, an API, SQL and evaluation. Alongside it, a business-analysis case study that takes a problem from requirements to a tested, documented solution.</p>
-  <a class="btn primary" href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/01-ai-ml-internship">ML project</a>
-  <a class="btn ghost" href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/02-business-analysis">Business-analysis case study</a>
+  <p class="lead">Machine Learning and Deep Learning Intern · VVDN Technologies · Nov–Dec 2023</p>
+  <p>One internship, two workstreams. The core was a machine-learning project on power plant data: stakeholder requirements, ground-truth labelling and five tuned regression models. Around it, I did the analysis, reporting, testing and training work that gets a solution into use. This portfolio shows both.</p>
+  <a class="btn primary" href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/01-ml-engineering">Workstream A · ML project</a>
+  <a class="btn ghost" href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/02-business-analysis">Workstream B · Business-analysis case study</a>
   <a class="btn ghost" href="https://github.com/Ritik7nehra/VVDN_Intern">GitHub repository</a>
 </div></header>
 
@@ -62,21 +62,21 @@
     <div class="stat"><b>4</b><span>PowerShell scripts</span></div>
   </div>
 
-  <div class="notice"><b>Authenticity note.</b> The VVDN internship letter, report and original model results are my real records. The ML-engineering extensions were built after the internship with agentic coding tools; each is labelled with whether it was run or not (PyTorch, Docker, BigQuery/Spark and recommender or NLP work were not). The business-analysis case study (<i>Project Meridian</i>) is a sanitised, illustrative sample with a fictional organisation and synthetic data; it contains no employer-confidential material.</div>
+  <div class="notice"><b>Authenticity note.</b> The VVDN internship letter, report and original model results are my real records. Workstream B is shown through a sanitised, illustrative case study (<i>Project Meridian</i>) with a fictional organisation and synthetic data; it contains no employer-confidential material. The ML-engineering extensions were built after the internship with agentic coding tools, and each is labelled with whether it was run (PyTorch, Docker, BigQuery/Spark and recommender or NLP work were not).</div>
 
   <section>
-    <h2>AI/ML internship · VVDN Technologies</h2>
+    <h2>Workstream A · Machine learning and data</h2>
     <p>Nov–Dec 2023 · Gathered stakeholder requirements, worked with global teams, labelled data for ground truth, and tuned five regression models to predict power plant output from temperature, pressure, humidity and vacuum.</p>
     <div class="two">
       <figure><img src="assets/03_model_comparison.png" alt="Model comparison"><figcaption>Internship protocol: the random forest was best (96.14% R² on re-run; 96.16% in the report).</figcaption></figure>
       <figure><img src="assets/06_tuned_comparison.png" alt="Tuned model comparison"><figcaption>Extension: leakage-safe tuning with CV-based selection; gradient boosting reaches 96.97% R², a paired-test-confirmed MAE gain of 0.26 MW.</figcaption></figure>
     </div>
     <figure><img src="assets/07_residual_diagnostics.png" alt="Residual diagnostics" style="max-width:760px;margin:auto"><figcaption>Residual diagnostics: unbiased, with a heavy tail (largest errors about 27 MW), documented in the model card.</figcaption></figure>
-    <p><a href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/01-ai-ml-internship">Code, tests, API, SQL, results, letter and report →</a></p>
+    <p><a href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/01-ml-engineering">Code, tests, API, SQL, results, letter and report →</a></p>
   </section>
 
   <section>
-    <h2>Business-analysis case study: the golden thread</h2>
+    <h2>Workstream B · Business analysis, reporting and delivery: the golden thread</h2>
     <p>Every artifact links to the next. A generator fails the build if a requirement has no story or a story has no test.</p>
     <div class="chain"><span>Gap</span><i>→</i><span>Business requirement</span><i>→</i><span>Functional requirement</span><i>→</i><span>User story + acceptance criteria</span><i>→</i><span>Test case</span><i>→</i><span>KPI / dashboard</span></div>
   </section>
@@ -120,14 +120,14 @@ const skills = [
  ["Low-code configuration & admin","Workflow specs, least-privilege roles matrix, administrator runbook.",[["Workflows","03-low-code-platform/workflow-design-specs.md"],["Roles","03-low-code-platform/roles-and-permissions-matrix.md"],["Runbook","03-low-code-platform/admin-runbook.md"]]],
  ["PowerShell & technical analysis","Batch validation, renaming, access review and ageing report scripts.",[["Module","05-document-processing/README.md"],["Scripts","05-document-processing/powershell"]]],
  ["Training & change enablement","Plan, role-based guides, FAQ and communication templates.",[["Plan","07-training-and-change/training-plan.md"],["Guides","07-training-and-change/README.md"]]],
- ["Data analysis & ML","Five regression models compared with cross-validation, then tuned with leakage-safe selection.",[["Project","01-ai-ml-internship/README.md"],["Model card","01-ai-ml-internship/docs/model-card.md"]]]
+ ["Data analysis & ML","Five regression models compared with cross-validation, then tuned with leakage-safe selection.",[["Project","01-ml-engineering/README.md"],["Model card","01-ml-engineering/docs/model-card.md"]]]
 ];
 const mlSkills = [
- ["Data quality & experiments","Schema, range, duplicate and drift checks as a gate; run log with data hash; paired significance and power analysis.",[["Quality","01-ai-ml-internship/src/ccpp_ml/data_quality.py"],["Stats","01-ai-ml-internship/experiments/significance_and_power.py"]]],
- ["Serving & testing","FastAPI service with validation, Dockerfile (build not run here), 16 pytest tests, CI workflow.",[["API","01-ai-ml-internship/serving/app.py"],["Tests","01-ai-ml-internship/tests"]]],
- ["SQL analytics","Window functions, CTEs and monitoring queries, run on SQLite; BigQuery/Spark not used.",[["Queries","01-ai-ml-internship/sql/queries.sql"],["Output","01-ai-ml-internship/sql/example_output.md"]]],
- ["Labelling & LLM evaluation","Annotation guidelines, inter-annotator agreement (simulated), retrieval and groundedness harness (no LLM calls).",[["Labelling","01-ai-ml-internship/data-labeling/guidelines.md"],["Eval","01-ai-ml-internship/llm-eval/README.md"]]],
- ["Experiment design & A/B testing","Offline-to-online plan, shadow and switchback designs, sample-size planning. Design only; no live test.",[["Design","01-ai-ml-internship/docs/experiment-design-and-ab-testing.md"]]]
+ ["Data quality & experiments","Schema, range, duplicate and drift checks as a gate; run log with data hash; paired significance and power analysis.",[["Quality","01-ml-engineering/src/ccpp_ml/data_quality.py"],["Stats","01-ml-engineering/experiments/significance_and_power.py"]]],
+ ["Serving & testing","FastAPI service with validation, Dockerfile (build not run here), 16 pytest tests, CI workflow.",[["API","01-ml-engineering/serving/app.py"],["Tests","01-ml-engineering/tests"]]],
+ ["SQL analytics","Window functions, CTEs and monitoring queries, run on SQLite; BigQuery/Spark not used.",[["Queries","01-ml-engineering/sql/queries.sql"],["Output","01-ml-engineering/sql/example_output.md"]]],
+ ["Labelling & LLM evaluation","Annotation guidelines, inter-annotator agreement (simulated), retrieval and groundedness harness (no LLM calls).",[["Labelling","01-ml-engineering/data-labeling/guidelines.md"],["Eval","01-ml-engineering/llm-eval/README.md"]]],
+ ["Experiment design & A/B testing","Offline-to-online plan, shadow and switchback designs, sample-size planning. Design only; no live test.",[["Design","01-ml-engineering/docs/experiment-design-and-ab-testing.md"]]]
 ];
 skills.unshift(...mlSkills);
 document.getElementById("skills").innerHTML = skills.map(s =>

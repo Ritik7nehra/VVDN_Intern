@@ -4,7 +4,7 @@ Regression comparison on the Combined Cycle Power Plant (CCPP) dataset.
 Reproduces the five-model study from the internship report and writes
 verified metrics + figures to ../results and ../figures.
 
-Usage (from the 01-ai-ml-internship folder):
+Usage (from the 01-ml-engineering folder):
     python src/run_models.py
 """
 from pathlib import Path

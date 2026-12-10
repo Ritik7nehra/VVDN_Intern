@@ -1,6 +1,8 @@
-# 02 · Business Analysis Portfolio: Project Meridian
+# 02 · Workstream B: Business Analysis, Reporting and Delivery (Project Meridian)
 
-> **A fictional, end-to-end case study**: *HR Hiring Workflow and Document Processing Modernisation* at Northfield Regional Authority. It demonstrates how I elicit, analyse, document and validate requirements, and carry them through design, testing, reporting and training. Everything is illustrative and contains no confidential or real organisation data.
+*Part of the same VVDN Technologies internship as [workstream A](../01-ml-engineering/README.md): the analysis, requirements, reporting, testing and training work I did alongside the machine-learning project.*
+
+> **A sanitised, end-to-end case study** that recreates the method of that work with a fictional organisation: *HR Hiring Workflow and Document Processing Modernisation* at Northfield Regional Authority. It demonstrates how I elicit, analyse, document and validate requirements, and carry them through design, testing, reporting and training. Everything is illustrative and contains no confidential or real organisation data.
 
 ![To-Be process](02-process-modeling/to-be-process.png)
 

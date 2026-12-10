@@ -1,4 +1,4 @@
-# Build from the 01-ai-ml-internship folder:  docker build -f serving/Dockerfile -t ccpp-api .
+# Build from the 01-ml-engineering folder:  docker build -f serving/Dockerfile -t ccpp-api .
 FROM python:3.12-slim AS base
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app

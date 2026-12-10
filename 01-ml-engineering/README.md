@@ -1,7 +1,9 @@
-# 01 · AI/ML Internship — VVDN Technologies
+# 01 · Workstream A: Machine Learning and Data — VVDN Technologies
 
-**Role:** AI/ML Intern · **Team:** AI/ML · **Period:** 01 Nov 2023 – 31 Dec 2023
+**Role:** Machine Learning and Deep Learning Intern · **Period:** 01 Nov 2023 – 31 Dec 2023
 **Project:** *Analysis on Efficient Energy Integration* — predicting electrical output of a Combined Cycle Power Plant (CCPP)
+
+This folder is the machine-learning workstream of one internship. The business-analysis, reporting and delivery workstream of the same internship is in [`02-business-analysis`](../02-business-analysis/README.md) and folders 03–07; the [root README](../README.md) shows both together.
 
 > Official documents: [internship letter](certificates/VVDN_Internship_Letter_Ritik.pdf) · [full internship report (PDF)](reports/Internship_report.pdf)
 

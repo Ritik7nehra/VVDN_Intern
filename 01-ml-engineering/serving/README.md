@@ -12,7 +12,7 @@ A small production-style API around the champion model.
 | Tests | `tests/test_api.py` exercises every endpoint with FastAPI's test client |
 
 ```bash
-# from 01-ai-ml-internship/
+# from 01-ml-engineering/
 cd src && python -m ccpp_ml.train --quick && cd ..          # or the full run
 CCPP_MODEL_PATH=models/ccpp_champion_quick.joblib PYTHONPATH=src:. uvicorn serving.app:app --port 8000
 
