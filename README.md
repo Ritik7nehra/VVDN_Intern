@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Ritik: Machine Learning and Deep Learning Intern, VVDN Technologies" width="100%"></p>
 
-# Internship Portfolio · Machine Learning & Deep Learning Intern, VVDN Technologies
+# Machine Learning & Deep Learning Intern, VVDN Technologies
 
 **Role:** Machine Learning and Deep Learning Intern · **Organisation:** VVDN Technologies · **Period:** 01 Nov 2023 – 31 Dec 2023
 
