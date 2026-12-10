@@ -1,0 +1,11 @@
+Object,EMP,HM,DH,FIN,HRC,HRS,HRL,PADM,BA,AUD
+Requisition,-,CRU*,R*A,RA,RU,RUA,R,R,R,R
+Onboarding checklist,R*U*,R*,-,-,CRU,CRU,R,R,R,R
+Standard HR document,CR*,R*,-,-,CRU,CRU,R,-,-,R
+Restricted HR document,C,-,-,-,-,CRU,R,-,-,R
+Exception queue item,-,-,-,-,RU,RU,RU,R,R,R
+Operational dashboards,-,R*,R*,R,R,R,R,R,R,R
+Reference data / routing rules,-,-,-,-,-,-,R,RUX,R,R
+Workflow configuration,-,-,-,-,-,-,-,RUX,R,R
+Audit log,-,-,-,-,-,-,R,R,-,R
+User and role management,-,-,-,-,-,-,-,CRUDX,-,R

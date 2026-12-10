@@ -1,0 +1,2 @@
+Defect ID,Raised date,Test case,Summary,Steps to reproduce,Expected,Actual,Severity,Priority,Status,Owner,Fix version,Retest result,Closed date
+DEF-001,,TC-xxx,(example) Hiring Manager can see identity document,1. Log in as HM 2. Open candidate,Restricted document hidden,Document listed,Critical,High,New,,,,

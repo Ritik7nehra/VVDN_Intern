@@ -1,0 +1,50 @@
+[
+  {
+    "model":"Random Forest (100 trees)",
+    "r2_test":0.965,
+    "mae_mw":2.3472,
+    "rmse_mw":3.1977,
+    "r2_cv5_mean":0.9612,
+    "r2_cv5_std":0.0031
+  },
+  {
+    "model":"Random Forest (10 trees)",
+    "r2_test":0.9614,
+    "mae_mw":2.4547,
+    "rmse_mw":3.3596,
+    "r2_cv5_mean":0.9572,
+    "r2_cv5_std":0.0026
+  },
+  {
+    "model":"Polynomial (deg 4)",
+    "r2_test":0.9443,
+    "mae_mw":3.1931,
+    "rmse_mw":4.0372,
+    "r2_cv5_mean":0.9398,
+    "r2_cv5_std":0.0035
+  },
+  {
+    "model":"SVR (RBF)",
+    "r2_test":0.943,
+    "mae_mw":3.1433,
+    "rmse_mw":4.0824,
+    "r2_cv5_mean":0.9401,
+    "r2_cv5_std":0.0029
+  },
+  {
+    "model":"Multiple Linear",
+    "r2_test":0.9325,
+    "mae_mw":3.5666,
+    "rmse_mw":4.4423,
+    "r2_cv5_mean":0.9286,
+    "r2_cv5_std":0.003
+  },
+  {
+    "model":"Decision Tree",
+    "r2_test":0.921,
+    "mae_mw":3.1633,
+    "rmse_mw":4.8074,
+    "r2_cv5_mean":0.9266,
+    "r2_cv5_std":0.0032
+  }
+]

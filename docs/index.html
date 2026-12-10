@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ritik · Business Analysis Internship Portfolio</title>
+<meta name="description" content="Business analysis, low-code, Power BI, PowerShell, UAT and training portfolio.">
+<style>
+  :root{--ink:#0B2545;--navy:#134074;--teal:#13A89E;--mint:#E6F6F4;--amber:#F2A541;--grey:#5b6b82;--line:#dde3ec;--bg:#F6F8FB}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{color:var(--navy)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header.hero{background:linear-gradient(135deg,#0B2545,#134074);color:#fff;padding:72px 0 64px}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.4rem);margin:0 0 8px;letter-spacing:-.5px}
+  .hero p.lead{font-size:1.25rem;color:#8FE3D9;margin:0 0 10px}
+  .hero p{max-width:720px;color:#C9D6EA;margin:0 0 26px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:600;margin:0 10px 10px 0}
+  .btn.primary{background:var(--teal);color:#fff}.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-top:-34px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;box-shadow:0 4px 14px rgba(11,37,69,.06)}
+  .stat b{display:block;font-size:1.9rem;color:var(--teal)}.stat span{color:var(--grey);font-size:.85rem}
+  section{padding:54px 0 6px}
+  h2{font-size:1.7rem;margin:0 0 6px}h2+p{color:var(--grey);margin-top:0}
+  .notice{background:#FFF8EA;border:1px solid #f4d9a4;border-radius:12px;padding:14px 18px;margin-top:26px;font-size:.95rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;margin-top:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0 0 12px;color:var(--grey);font-size:.93rem}
+  .card .links a{display:inline-block;font-size:.85rem;margin-right:12px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--mint)}
+  .tag{display:inline-block;background:var(--mint);color:#0b6e66;border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:600;margin-bottom:8px}
+  figure{margin:22px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+  figure img{width:100%;height:auto;display:block;border-radius:8px}
+  figcaption{color:var(--grey);font-size:.88rem;margin-top:8px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:760px){.two{grid-template-columns:1fr}}
+  .chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+  .chain span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:600;font-size:.9rem}
+  .chain i{color:var(--teal);font-style:normal;font-weight:700}
+  footer{margin-top:60px;padding:28px 0;border-top:1px solid var(--line);color:var(--grey);font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Ritik</h1>
+  <p class="lead">Business Analysis · Low-Code · Power BI · Automation</p>
+  <p>An internship portfolio that shows how I take a business problem from requirements to a tested, documented, trained-for solution, plus an AI/ML internship at VVDN Technologies.</p>
+  <a class="btn primary" href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/02-business-analysis">View the case study</a>
+  <a class="btn ghost" href="https://github.com/Ritik7nehra/VVDN_Intern">GitHub repository</a>
+</div></header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>12</b><span>business requirements</span></div>
+    <div class="stat"><b>24</b><span>functional requirements</span></div>
+    <div class="stat"><b>18</b><span>user stories</span></div>
+    <div class="stat"><b>41</b><span>test cases</span></div>
+    <div class="stat"><b>14</b><span>scored gaps</span></div>
+    <div class="stat"><b>4</b><span>PowerShell scripts</span></div>
+  </div>
+
+  <div class="notice"><b>Authenticity note.</b> The VVDN internship letter, report and model results are my real records. The business-analysis case study (<i>Project Meridian</i>) is a sanitised, illustrative sample with a fictional organisation and synthetic data; it contains no employer-confidential material.</div>
+
+  <section>
+    <h2>The golden thread</h2>
+    <p>Every artifact links to the next. A generator fails the build if a requirement has no story or a story has no test.</p>
+    <div class="chain"><span>Gap</span><i>→</i><span>Business requirement</span><i>→</i><span>Functional requirement</span><i>→</i><span>User story + acceptance criteria</span><i>→</i><span>Test case</span><i>→</i><span>KPI / dashboard</span></div>
+  </section>
+
+  <section>
+    <h2>Skills, with evidence</h2>
+    <p>Each card links to the artifact in the repository.</p>
+    <div class="grid" id="skills"></div>
+  </section>
+
+  <section>
+    <h2>From As-Is to To-Be</h2>
+    <div class="two">
+      <figure><img src="assets/as-is-process.png" alt="As-Is process diagram"><figcaption>As-Is: manual classification, bad scans found late, no audit trail.</figcaption></figure>
+      <figure><img src="assets/to-be-process.png" alt="To-Be process diagram"><figcaption>To-Be: validation at intake, rule-based routing, exception queue, audit log.</figcaption></figure>
+    </div>
+    <figure><img src="assets/gap-prioritisation.png" alt="Gap prioritisation chart" style="max-width:760px;margin:auto"><figcaption>14 gaps scored on impact and effort and sequenced into delivery waves.</figcaption></figure>
+  </section>
+
+  <section>
+    <h2>Reporting design</h2>
+    <p>Two-page Power BI report design on synthetic data (rendered in Python; DAX and Power Query are in the repo).</p>
+    <figure><img src="assets/page1-executive-overview.png" alt="Executive overview dashboard"><figcaption>Executive overview: approval time, first-pass yield, SLA compliance, ageing.</figcaption></figure>
+    <figure><img src="assets/page2-operations.png" alt="Operations dashboard"><figcaption>Operations view: exception Pareto, ageing by queue, channel quality.</figcaption></figure>
+  </section>
+
+  <section>
+    <h2>AI/ML internship · VVDN Technologies</h2>
+    <p>Nov–Dec 2023 · Predicting electrical output of a combined cycle power plant with five regression models.</p>
+    <figure><img src="assets/03_model_comparison.png" alt="Model comparison" style="max-width:760px;margin:auto"><figcaption>Random forest was the best model (96.14% R² on re-run; 96.16% in the report).</figcaption></figure>
+    <p><a href="https://github.com/Ritik7nehra/VVDN_Intern/tree/main/01-ai-ml-internship">Code, data, results, letter and report →</a></p>
+  </section>
+
+  <footer>© Ritik · <a href="https://github.com/Ritik7nehra">@Ritik7nehra</a></footer>
+</div>
+
+<script>
+const base = "https://github.com/Ritik7nehra/VVDN_Intern/blob/main/";
+const skills = [
+ ["Requirements gathering & analysis","BRD, functional and non-functional requirements, business rules catalogue.",[["BRD","02-business-analysis/01-requirements/business-requirements-document.md"],["Rules","02-business-analysis/01-requirements/business-rules-catalog.md"]]],
+ ["Process modelling (As-Is / To-Be)","Swimlane models with pain points mapped to gaps and requirements.",[["As-Is","02-business-analysis/02-process-modeling/as-is-process.md"],["To-Be","02-business-analysis/02-process-modeling/to-be-process.md"]]],
+ ["Gap analysis & improvement","Scored register, impact/effort chart and delivery waves.",[["Analysis","02-business-analysis/03-gap-analysis/gap-analysis.md"],["Register","02-business-analysis/03-gap-analysis/gap-register.csv"]]],
+ ["Stakeholders & workshops","Register, RACI, workshop playbook with agendas and techniques.",[["Register","02-business-analysis/05-stakeholder-engagement/stakeholder-register-and-raci.md"],["Playbook","02-business-analysis/05-stakeholder-engagement/workshop-playbook.md"]]],
+ ["User stories & acceptance criteria","18 stories in Given/When/Then with full traceability.",[["Stories","02-business-analysis/01-requirements/user-stories-and-acceptance-criteria.md"],["Traceability","02-business-analysis/01-requirements/requirements-traceability-matrix.md"]]],
+ ["Procurement: RFP / RFQ / RFI","Requirements, templates and a formula-driven vendor scorecard.",[["RFP","02-business-analysis/04-procurement/rfp-business-requirements.md"],["Scorecard","02-business-analysis/04-procurement/vendor-evaluation-scorecard.xlsx"]]],
+ ["Power BI & visualisation","Star schema, 17 DAX measures, Power Query, two-page report design.",[["Package","04-power-bi/README.md"],["DAX","04-power-bi/dax/measures.dax"]]],
+ ["UAT & test cases","UAT plan, 41 traced test cases, defect log, sign-off, SaaS regression checklist.",[["Plan","06-uat-testing/uat-plan.md"],["Cases","06-uat-testing/test-cases.md"]]],
+ ["Low-code configuration & admin","Workflow specs, least-privilege roles matrix, administrator runbook.",[["Workflows","03-low-code-platform/workflow-design-specs.md"],["Roles","03-low-code-platform/roles-and-permissions-matrix.md"],["Runbook","03-low-code-platform/admin-runbook.md"]]],
+ ["PowerShell & technical analysis","Batch validation, renaming, access review and ageing report scripts.",[["Module","05-document-processing/README.md"],["Scripts","05-document-processing/powershell"]]],
+ ["Training & change enablement","Plan, role-based guides, FAQ and communication templates.",[["Plan","07-training-and-change/training-plan.md"],["Guides","07-training-and-change/README.md"]]],
+ ["Data analysis & ML","Five regression models compared with cross-validation.",[["Project","01-ai-ml-internship/README.md"]]]
+];
+document.getElementById("skills").innerHTML = skills.map(s =>
+  `<div class="card"><span class="tag">Skill</span><h3>${s[0]}</h3><p>${s[1]}</p><div class="links">` +
+  s[2].map(l => `<a href="${base}${l[1]}">${l[0]}</a>`).join("") + `</div></div>`).join("");
+</script>
+</body>
+</html>

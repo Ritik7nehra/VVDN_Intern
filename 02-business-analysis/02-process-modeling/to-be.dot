@@ -1,0 +1,22 @@
+digraph tobe {
+  rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.45;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#E6F6F4", color="#13A89E", margin="0.15,0.08"];
+  edge [color="#13A89E", fontname="Helvetica", fontsize=9];
+  labelloc=t; label="To-Be: digital requisitions and rule-driven document flow"; fontname="Helvetica-Bold"; fontsize=15; fontcolor="#0B2545";
+
+  subgraph cluster_hm { label="Hiring Manager"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    t1 [label="Submit digital\nrequisition"]; t9 [label="Track live status"]; }
+  subgraph cluster_sys { label="Low-code platform (automated)"; style="rounded"; color="#13A89E"; fontname="Helvetica-Bold"; fontsize=11;
+    s1 [label="Build approval chain\n(budget thresholds)"]; s2 [label="Ingest + classify\n(barcode / filename)"]; s3 [label="Validate metadata\nand scan quality", shape=diamond, fillcolor="#FFF4DE", color="#F2A541"]; s4 [label="Route to queue\n(priority first)"]; s5 [label="Log every action\n(audit trail)"]; s6 [label="Dashboards\n(Power BI)"]; }
+  subgraph cluster_ap { label="Approvers"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    t2 [label="Approve / reject /\nreturn with comment"]; }
+  subgraph cluster_hc { label="HR Coordinator"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    h1 [label="Scan batch with\ncover sheets"]; h2 [label="Work exception queue\n(reason + owner)"]; }
+  subgraph cluster_hs { label="HR Specialist"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    q1 [label="Process clean items\nfrom own queue"]; }
+  t1 -> s1 -> t2 -> t9;
+  h1 -> s2 -> s3;
+  s3 -> s4 [label="pass"]; s4 -> q1;
+  s3 -> h2 [label="fail: quarantined", color="#D1495B", fontcolor="#D1495B"]; h2 -> s2 [label="resubmit", style=dashed, color="#D1495B"];
+  s1 -> s5 [style=dotted]; s4 -> s5 [style=dotted]; s5 -> s6 [style=dotted];
+}

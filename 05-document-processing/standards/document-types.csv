@@ -1,0 +1,13 @@
+DocTypeCode,DocTypeName,Restricted,RetentionClass,TargetQueue,Priority
+OFFERACC,Offer acceptance,N,R7,Offers,Y
+IDVERIFY,Identity verification,Y,R7,Compliance,Y
+BGCHECK,Background check consent,Y,R7,Compliance,N
+W4TAX,Tax withholding form,N,R7,Payroll,N
+DIRDEP,Direct deposit form,N,R7,Payroll,N
+BENENR,Benefits enrolment,N,R7,Benefits,N
+MEDDECL,Medical declaration,Y,R10,Compliance,N
+EMPCONT,Employment contract,N,R10,Offers,N
+POLICYACK,Policy acknowledgement,N,R3,Onboarding,N
+EMERCON,Emergency contact,N,R3,Onboarding,N
+EDUCERT,Education certificate,N,R7,Compliance,N
+REQFORM,Requisition supporting document,N,R3,Recruitment,N
