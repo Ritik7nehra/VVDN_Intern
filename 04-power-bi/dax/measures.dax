@@ -1,0 +1,87 @@
+// ============================================================================
+// Project Meridian (synthetic sample): DAX measures
+// Model: DimDate, DimDepartment, DimDocType, FactRequisition, FactDocument
+// See ../model/data-model.md for relationships. Measure names map to KPIs in
+// 02-business-analysis/01-requirements/requirements-traceability-matrix.md
+// ============================================================================
+
+// ---------- Calculated columns (add in the model) ---------------------------
+// FactRequisition
+//   ApprovalDays = IF ( NOT ISBLANK ( FactRequisition[ApprovedDate] ),
+//                       DATEDIFF ( FactRequisition[CreatedDate], FactRequisition[ApprovedDate], DAY ) )
+// FactDocument
+//   IsException  = IF ( FactDocument[ExceptionReason] <> "", 1, 0 )
+//   HoursToRoute = IF ( NOT ISBLANK ( FactDocument[RoutedDateTime] ),
+//                       DATEDIFF ( FactDocument[ReceivedDate], FactDocument[RoutedDateTime], HOUR ) )
+//   SLAHours     = IF ( RELATED ( DimDocType[Priority] ) = "Y", 24, 48 )
+//   MeetsScanStd = IF ( FactDocument[DPI] >= 300 && FactDocument[QualityScore] >= 70, 1, 0 )
+
+// ---------- Helper ----------------------------------------------------------
+Data As Of = MAX ( DimDate[Date] )
+
+// ---------- Volumes ---------------------------------------------------------
+Documents Received = COUNTROWS ( FactDocument )
+Requisitions Created = COUNTROWS ( FactRequisition )
+Requisitions Approved = CALCULATE ( COUNTROWS ( FactRequisition ), FactRequisition[Status] = "Approved" )
+
+// ---------- KPI-01 Requisition approval cycle time --------------------------
+Avg Approval Days =
+AVERAGEX (
+    FILTER ( FactRequisition, FactRequisition[Status] = "Approved" ),
+    FactRequisition[ApprovalDays]
+)
+
+Avg Approval Days Prior Month =
+CALCULATE ( [Avg Approval Days], DATEADD ( DimDate[Date], -1, MONTH ) )
+
+Approval Days MoM Change = [Avg Approval Days] - [Avg Approval Days Prior Month]
+
+// ---------- KPI-02 First-pass yield -----------------------------------------
+First Pass Yield % =
+DIVIDE ( CALCULATE ( [Documents Received], FactDocument[IsException] = 0 ), [Documents Received] )
+
+// ---------- KPI-03 Queue ageing (open and unresolved items) ------------------
+Open Items =
+CALCULATE ( COUNTROWS ( FactDocument ), FactDocument[Status] IN { "Open", "Quarantined" } )
+
+Open Items Over 2 Days =
+VAR AsOf = CALCULATE ( [Data As Of], ALL ( DimDate ) )   // evaluated outside the row context
+RETURN
+    COUNTROWS (
+        FILTER (
+            FactDocument,
+            FactDocument[Status] IN { "Open", "Quarantined" }
+                && DATEDIFF ( FactDocument[ReceivedDate], AsOf, DAY ) > 2
+        )
+    )
+
+// ---------- KPI-04 Rework rate ----------------------------------------------
+Rework Rate % =
+DIVIDE ( CALCULATE ( [Documents Received], FactDocument[Status] = "Reworked" ), [Documents Received] )
+
+// ---------- KPI-05 SLA compliance -------------------------------------------
+SLA Compliance % =
+VAR Routed = CALCULATE ( COUNTROWS ( FactDocument ), NOT ISBLANK ( FactDocument[RoutedDateTime] ) )
+VAR Within =
+    COUNTROWS ( FILTER ( FactDocument, NOT ISBLANK ( FactDocument[HoursToRoute] ) && FactDocument[HoursToRoute] <= FactDocument[SLAHours] ) )
+RETURN DIVIDE ( Within, Routed )
+
+// ---------- KPI-06 Time to route --------------------------------------------
+Avg Hours To Route = AVERAGE ( FactDocument[HoursToRoute] )
+
+// ---------- KPI-07 Scan quality pass rate -----------------------------------
+Scan Quality Pass % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( FactDocument ), FactDocument[Channel] = "Scanner", FactDocument[MeetsScanStd] = 1 ),
+    CALCULATE ( COUNTROWS ( FactDocument ), FactDocument[Channel] = "Scanner" )
+)
+
+// ---------- Exceptions analysis (Pareto) ------------------------------------
+Exceptions = CALCULATE ( COUNTROWS ( FactDocument ), FactDocument[IsException] = 1 )
+
+Exception Share % =
+DIVIDE ( [Exceptions], CALCULATE ( [Exceptions], ALL ( FactDocument[ExceptionReason] ) ) )
+
+// ---------- Conditional formatting helper -----------------------------------
+FPY Status Colour =
+SWITCH ( TRUE (), [First Pass Yield %] >= 0.9, "#13A89E", [First Pass Yield %] >= 0.8, "#F2A541", "#D1495B" )

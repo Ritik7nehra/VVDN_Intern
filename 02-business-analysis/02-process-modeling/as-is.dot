@@ -1,0 +1,21 @@
+digraph asis {
+  rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.45;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#EEF2F7", color="#8D99AE", margin="0.15,0.08"];
+  edge [color="#8D99AE", fontname="Helvetica", fontsize=9];
+  labelloc=t; label="As-Is: paper requisitions and manually handled scans"; fontname="Helvetica-Bold"; fontsize=15; fontcolor="#0B2545";
+
+  subgraph cluster_hm { label="Hiring Manager"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    a1 [label="Complete paper /\nWord requisition"]; a2 [label="Email to approvers\nand chase by phone"]; }
+  subgraph cluster_ap { label="Approvers"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    a3 [label="Approve by email\nor sign paper"]; }
+  subgraph cluster_hc { label="HR Coordinator"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    b1 [label="Scan batch to\nshared folder"]; b2 [label="Open every file;\nclassify by eye"]; b3 [label="Rename file\n(no standard)"]; b4 [label="Re-key details\ninto spreadsheet"]; b5 [label="Email file to\nthe right specialist"]; }
+  subgraph cluster_hs { label="HR Specialist"; style="rounded"; color="#cbd2dc"; fontname="Helvetica-Bold"; fontsize=11;
+    c1 [label="Open attachment"]; c2 [label="Illegible or\nincomplete?", shape=diamond, fillcolor="#FFF4DE", color="#F2A541"]; c3 [label="Email coordinator\nto rescan"]; c4 [label="Process document"]; }
+  a1 -> a2 -> a3 -> c4 [style=dashed, label="no tracking"];
+  b1 -> b2 -> b3 -> b4 -> b5 -> c1 -> c2;
+  c2 -> c3 [label="yes (found late)", color="#D1495B", fontcolor="#D1495B"]; c3 -> b1 [color="#D1495B", style=dashed];
+  c2 -> c4 [label="no"];
+  p1 [label="Pain points:\n• no status visibility\n• no audit trail\n• open access to all files\n• single point of knowledge\n• rework discovered late", shape=note, fillcolor="#FDECEC", color="#D1495B", fontsize=10];
+  c4 -> p1 [style=invis];
+}
