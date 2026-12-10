@@ -1,7 +1,7 @@
 """
 FastAPI model-serving app for the CCPP power-output model.
 
-    uvicorn serving.app:app --reload        (run from 01-ai-ml-internship/src with PYTHONPATH=. or in Docker)
+    uvicorn serving.app:app --reload        (run from 01-ml-engineering/src with PYTHONPATH=. or in Docker)
 
 Endpoints: GET /health · GET /metadata · POST /predict · POST /predict/batch
 Inputs are validated against plausible sensor ranges (HTTP 422 on violation). Inputs inside the plausible range but
